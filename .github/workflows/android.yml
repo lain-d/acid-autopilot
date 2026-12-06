@@ -25,6 +25,7 @@ jobs:
         run: |
           mkdir -p www
           cp ../index.html ../ladder.js ../favicon-32.png ../icon-192.png ../apple-touch-icon.png native.js www/
+          cp -r ../samples www/
           sed -i 's#</body>#<script src="native.js"></script></body>#' www/index.html
           python3 patch-web.py www/index.html
       - name: Install Capacitor

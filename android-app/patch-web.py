@@ -18,6 +18,6 @@ def one(a, b):
     s = s.replace(a, b)
 one("function aheadSec(){ return document.hidden?8:.35; }", "function aheadSec(){ return document.hidden?3:.35; }")
 one("var c=live.ctx, want=running&&document.hidden;", "var c=live.ctx, want=false;")
-one("var DJ={ecoRev:false,", "var DJ={ecoRev:true,")
+one("ecoRev:false,disp:", "ecoRev:true,disp:")
 open(p, "w", encoding="utf-8").write(s)
 print("patched", p)

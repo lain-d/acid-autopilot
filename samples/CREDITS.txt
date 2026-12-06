@@ -1,0 +1,18 @@
+Recorded instruments used by Acid Autopilot's optional "Recorded" sounds.
+The files were trimmed, levelled, looped and re-encoded as mono MP3.
+
+VCSL (Versilian Community Sample Library) by Versilian Studios, CC0 1.0
+  https://github.com/sgossner/VCSL
+  piano_*, vibes_*, marimba_*, kalimba_*, glock_*, sax_*, d_clap_*, d_ahat_*, d_shaker*, d_tamb, d_bongo_*, d_conga*, d_cowbell
+
+VSCO 2 Community Edition by Versilian Studios, CC0 1.0
+  https://github.com/sgossner/VSCO-2-CE
+  strings_*, pizz_*, trumpet_*, trombone_*, flute_*
+
+jRhodes3d by Jeff Learman, samples licensed CC BY 4.0
+  https://github.com/jlearman/jRhodes3d
+  https://creativecommons.org/licenses/by/4.0/
+  rhodes_*
+
+Sonic Pi drum samples, CC0 1.0 (via https://github.com/danigb/samples)
+  d_kick_*, d_snare_*, d_hat_*, d_snap
